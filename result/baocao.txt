@@ -1,0 +1,13 @@
+BAO CAO THONG KE DIEM SINH VIEN
+================================
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 8.75
+Sinh vien dat ket qua cao nhat:
+- SV02 | Tran Thi Binh | DTB: 8.75 | Xep loai: Gioi
+
+Danh sach chi tiet:
+- SV01 | Nguyen Van An | Python: 8.0 | CSDL: 7.5 | DTB: 7.75 | Xep loai: Kha
+- SV02 | Tran Thi Binh | Python: 9.0 | CSDL: 8.5 | DTB: 8.75 | Xep loai: Gioi
+- SV03 | Le Minh Cuong | Python: 6.5 | CSDL: 7.0 | DTB: 6.75 | Xep loai: Kha
+- SV04 | Pham Thuy Dung | Python: 5.0 | CSDL: 5.5 | DTB: 5.25 | Xep loai: Trung binh
+- SV05 | Hoang Quoc Em | Python: 4.0 | CSDL: 4.6 | DTB: 4.30 | Xep loai: Yeu
